@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ProCRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+        <h2>🚀 ProCRM</h2>
+        <ul>
+            <li onclick="showDashboard()">Dashboard</li>
+            <li onclick="showLeads()">Leads</li>
+        </ul>
+    </div>
+
+    <div class="main">
+
+        <!-- DASHBOARD -->
+        <div id="dashboardSection">
+            <h2>Dashboard 👋</h2>
+
+            <div class="cards">
+                <div class="card blue">
+                    <h3>Total Leads</h3>
+                    <p id="totalLeads">0</p>
+                </div>
+
+                <div class="card green">
+                    <h3>Converted</h3>
+                    <p id="convertedLeads">0</p>
+                </div>
+
+                <div class="card orange">
+                    <h3>Contacted</h3>
+                    <p id="contactedLeads">0</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- LEADS -->
+        <div id="leadsSection" style="display:none;">
+            <h2>Leads Management</h2>
+
+            <div class="form-box">
+                <input type="text" id="name" placeholder="Client Name">
+                <input type="email" id="email" placeholder="Client Email">
+
+                <select id="status">
+                    <option value="New">New</option>
+                    <option value="Contacted">Contacted</option>
+                    <option value="Converted">Converted</option>
+                </select>
+
+                <button onclick="addLead()">Add Lead</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="leadTable"></tbody>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
